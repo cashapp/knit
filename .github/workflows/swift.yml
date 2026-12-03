@@ -11,7 +11,7 @@ on:
 
 jobs:
   build-knit-swift:
-    runs-on: macos-latest
+    runs-on: macos-15
     strategy:
       matrix:
         xcode-version: ["16.4", "26.0.1"]
